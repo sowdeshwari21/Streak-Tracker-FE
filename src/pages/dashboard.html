@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<h1>Dashboard</h1>
+
+<div class="dashboard">
+  <div class="card">
+    <h3>Current Streak</h3>
+    <p id="currentStreak">0</p>
+  </div>
+
+  <div class="card">
+    <h3>Longest Streak</h3>
+    <p id="longestStreak">0</p>
+  </div>
+
+  <div class="card">
+    <h3>Total Study Days</h3>
+    <p id="totalDays">0</p>
+  </div>
+
+  <div class="card">
+    <h3>Total Hours</h3>
+    <p id="totalHours">0</p>
+  </div>
+</div>
+
+<div class="actions">
+  <button onclick="goToLog()">Add Study Log</button>
+  <button onclick="goToHistory()">View History</button>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script src="../scripts/api.js"></script>
+<script src="../scripts/dashboard.js"></script>
+</body>
+</html>
